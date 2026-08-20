@@ -30,3 +30,4 @@ router.post('/', auditWrite, (req, res) => {
 });
 
 module.exports = router;
+//posts.js

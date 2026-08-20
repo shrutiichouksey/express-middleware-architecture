@@ -25,3 +25,4 @@ module.exports = function timing(req, res, next) {
   next();
 
 };
+//timing.js

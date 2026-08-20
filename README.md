@@ -23,3 +23,4 @@ Open the files and complete the following TODO blocks:
 5. `routes/posts.js` — Mount the `auditWrite` middleware per-route on the `POST` endpoint only.
 
 See `question.md` for the full brief and testing examples.
+//read
